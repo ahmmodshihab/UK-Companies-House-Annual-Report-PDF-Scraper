@@ -2,7 +2,7 @@
 
 > Automated pipeline to collect & download annual filings for the UK's **Top 100 LSE-listed companies** directly from the official UK government registry.
 
-![Output](output_sample/image.png)  ![Output](output_sample/image2.png)
+![Output](output_sample/image.png)  ![Output](output_sample/image3.png) 
 
 
 ---
@@ -27,6 +27,9 @@ The pipeline runs in two distinct phases:
 - 📁 Portfolio monitoring — track filing activity across a company watchlist
 
 ---
+
+## Project Report:
+[Download Project Report (PDF)](output_sample\UK_Companies_House_Scraper.pdf)
 
 ## 🏗️ System Architecture
 
